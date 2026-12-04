@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Clarin | Applied AI Product &amp; Operations</title>
+  <meta name="description" content="Daniel Clarin designs AI workflows that teams can build, test and operate: product requirements, prompts, evaluation rubrics and the rules for where a person makes the call.">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daniel Clarin | Applied AI Product &amp; Operations">
+  <meta property="og:description" content="I design AI workflows that teams can build, test and operate.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Daniel Clarin, back to top">
+        <span class="brand-mark" aria-hidden="true">DC</span>
+        <span class="brand-name">Daniel Clarin</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#work" data-nav>Work</a></li>
+          <li><a href="#experience" data-nav>Experience</a></li>
+          <li><a href="#skills" data-nav>Skills</a></li>
+          <li><a href="#contact" data-nav>Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--sm header-cta" href="mailto:daniel@alltortsolutions.com">Email me</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Open menu</span>
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title" data-hero>
+      <canvas class="hero-canvas" aria-hidden="true" data-network></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Applied AI Product Leader &amp; Workflow Architect</span>
+          </p>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="w" style="--i:0"><span>I</span></span>
+            <span class="w" style="--i:1"><span>design</span></span>
+            <span class="w" style="--i:2"><span>AI</span></span>
+            <span class="w" style="--i:3"><span>workflows</span></span>
+            <span class="w" style="--i:4"><span>that</span></span>
+            <span class="w" style="--i:5"><span>teams</span></span>
+            <span class="w" style="--i:6"><span>can</span></span>
+            <span class="w" style="--i:7"><span><em class="verb" style="--v:0">build</em>,</span></span>
+            <span class="w" style="--i:8"><span><em class="verb" style="--v:1">test</em></span></span>
+            <span class="w" style="--i:9"><span>and</span></span>
+            <span class="w" style="--i:10"><span><em class="verb" style="--v:2">operate</em>.</span></span>
+          </h1>
+
+          <p class="hero-bio">
+            I’m Daniel Clarin, a founder and operator in Coral Gables, Florida. I write the requirements,
+            prompts and evaluation rubrics for AI workflows, and decide where a person makes the call.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary magnetic" href="#work">
+              View selected work
+              <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" /></svg>
+            </a>
+            <a class="btn btn--ghost magnetic" href="assets/Daniel-Clarin-Resume.pdf" download>
+              Download résumé
+              <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m-4-4 4 4 4-4M4 16h12" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="flow-card" aria-label="Example: the path an AI-assisted workflow takes to release" data-flow>
+          <div class="flow-card__head">
+            <span class="flow-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="flow-card__file">example-workflow.run</span>
+            <span class="flow-status" data-flow-status>Running</span>
+          </div>
+          <ol class="flow-steps">
+            <li class="flow-step">
+              <span class="flow-step__num">01</span>
+              <span class="flow-step__body"><strong>Input arrives</strong><span>Photo, form or document</span></span>
+              <span class="flow-step__tag">intake</span>
+            </li>
+            <li class="flow-step">
+              <span class="flow-step__num">02</span>
+              <span class="flow-step__body"><strong>AI assists</strong><span>Identify, extract, draft</span></span>
+              <span class="flow-step__tag">model</span>
+            </li>
+            <li class="flow-step">
+              <span class="flow-step__num">03</span>
+              <span class="flow-step__body"><strong>Business rules apply</strong><span>Policy, thresholds, routing</span></span>
+              <span class="flow-step__tag">rules</span>
+            </li>
+            <li class="flow-step flow-step--human">
+              <span class="flow-step__num">04</span>
+              <span class="flow-step__body"><strong>A person makes the call</strong><span>Review triggers and approvals</span></span>
+              <span class="flow-step__tag">human</span>
+            </li>
+            <li class="flow-step">
+              <span class="flow-step__num">05</span>
+              <span class="flow-step__body"><strong>Released</strong><span>Logged, auditable, measured</span></span>
+              <span class="flow-step__tag">release</span>
+            </li>
+          </ol>
+          <div class="flow-gate">
+            <div class="flow-gate__row">
+              <span>Quality gate</span>
+              <span class="flow-gate__val" data-flow-gate>Checking criteria</span>
+            </div>
+            <div class="flow-gate__bar"><span data-flow-bar></span></div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container">
+        <dl class="facts">
+          <div class="fact"><dt>Based in</dt><dd>Coral Gables, Florida</dd></div>
+          <div class="fact"><dt>Role</dt><dd>Founder &amp; operator</dd></div>
+          <div class="fact"><dt>Domains</dt><dd>AI valuation · legal fintech · operations</dd></div>
+          <div class="fact"><dt>Lane</dt><dd>Product, evaluation &amp; rollout</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <section class="ticker" aria-label="Focus areas">
+      <div class="ticker__track">
+        <ul class="ticker__list">
+          <li>AI workflow architecture</li>
+          <li>Prompt &amp; knowledge design</li>
+          <li>LLM evaluation</li>
+          <li>Acceptance criteria</li>
+          <li>Human-in-the-loop review</li>
+          <li>Product requirements</li>
+          <li>CRM workflows</li>
+          <li>Technical program delivery</li>
+          <li>Pilot scorecards</li>
+          <li>Governance controls</li>
+        </ul>
+        <ul class="ticker__list" aria-hidden="true">
+          <li>AI workflow architecture</li>
+          <li>Prompt &amp; knowledge design</li>
+          <li>LLM evaluation</li>
+          <li>Acceptance criteria</li>
+          <li>Human-in-the-loop review</li>
+          <li>Product requirements</li>
+          <li>CRM workflows</li>
+          <li>Technical program delivery</li>
+          <li>Pilot scorecards</li>
+          <li>Governance controls</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="section manifesto" aria-label="How I work">
+      <div class="container">
+        <p class="label reveal"><span>01</span> The approach</p>
+        <p class="manifesto__text" data-manifesto>
+          Define the problem. Map every decision. Decide where <em>AI assists</em>,
+          <em>rules apply</em> and <em>a person decides</em>. Set the <em>quality bar</em>,
+          then roll it out.
+        </p>
+      </div>
+    </section>
+
+    <!-- LANE -->
+    <section class="section section--alt lane" aria-labelledby="lane-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label"><span>02</span> How I lead technical work</p>
+          <h2 id="lane-title">Clear ownership, from problem to release.</h2>
+          <p class="section-lede">
+            I own what the system should do and how it’s judged. Engineers own the code, infrastructure and
+            deployment.
+          </p>
+        </div>
+
+        <div class="lane-grid">
+          <article class="lane-col lane-col--mine spot reveal">
+            <p class="lane-col__kicker">I own</p>
+            <h3>Product &amp; evaluation</h3>
+            <ul class="lane-list">
+              <li>Problem definition</li>
+              <li>Workflow design</li>
+              <li>Business rules</li>
+              <li>Evaluation criteria</li>
+              <li>Rollout decisions</li>
+            </ul>
+          </article>
+
+          <div class="lane-bridge reveal" aria-hidden="true">
+            <span class="lane-bridge__line"></span>
+            <span class="lane-bridge__chip">Feasibility &amp; tradeoffs</span>
+            <span class="lane-bridge__line"></span>
+          </div>
+
+          <article class="lane-col spot reveal">
+            <p class="lane-col__kicker">Engineering owns</p>
+            <h3>Implementation</h3>
+            <ul class="lane-list">
+              <li>Production code</li>
+              <li>Infrastructure</li>
+              <li>Deployment</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label"><span>03</span> Selected work</p>
+          <h2 id="work-title" class="sheen">Workflows, from first input to final call.</h2>
+          <p class="section-lede">
+            Public-safe overviews of what I decided and where engineering took over. No client data or
+            internal prompts.
+          </p>
+        </div>
+
+        <div class="cases" data-flip-group data-flip-threshold="0.2">
+          <!-- ECV SnapSell -->
+          <article class="case flip" data-flip>
+            <div class="flip__inner">
+              <div class="case__front flip__face flip__front spot">
+                <div class="case__copy">
+                  <p class="case__eyebrow">ECV SnapSell · AI valuation workflow</p>
+                  <h3 class="flip-title">From photo to valuation</h3>
+                  <p class="case__desc" data-type>
+                    Coin identification, grading and valuation for app and kiosk pilots. I set the evidence order and
+                    review triggers, then turned policy into prompts and handoffs.
+                  </p>
+                  <dl class="case__meta">
+                    <div><dt>My role</dt><dd>Product requirements &amp; evaluation design</dd></div>
+                    <div><dt>Built by</dt><dd>Engineering team</dd></div>
+                  </dl>
+                  <ul class="chips" aria-label="Artifacts">
+                    <li>Evidence hierarchy</li>
+                    <li>Review triggers</li>
+                    <li>Edge cases</li>
+                    <li>Quality thresholds</li>
+                  </ul>
+                </div>
+                <div class="case__visual" aria-label="Flow: image input, identification, grading estimate, comparable sales, human review" role="img">
+                  <ol class="pipeline">
+                    <li class="pipe" style="--i:0"><span class="pipe__num">01</span><span class="pipe__label">Image input</span></li>
+                    <li class="pipe" style="--i:1"><span class="pipe__num">02</span><span class="pipe__label">Identification</span></li>
+                    <li class="pipe" style="--i:2"><span class="pipe__num">03</span><span class="pipe__label">Grading estimate</span></li>
+                    <li class="pipe" style="--i:3"><span class="pipe__num">04</span><span class="pipe__label">Comparable sales</span></li>
+                    <li class="pipe pipe--human" style="--i:4"><span class="pipe__num">05</span><span class="pipe__label">Human review</span><span class="pipe__badge">Person decides</span></li>
+                  </ol>
+                  <p class="visual-note">Conceptual flow · not production architecture</p>
+                </div>
+              </div>
+              <div class="case__back flip__face flip__back" aria-hidden="true">
+                <span class="case__back-label">Case 01 / 03</span>
+                <span class="case__back-name">SnapSell</span>
+                <span class="case__back-tag">AI valuation workflow</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ATS Solar -->
+          <article class="case flip" data-flip>
+            <div class="flip__inner">
+              <div class="case__front flip__face flip__front spot">
+                <div class="case__copy">
+                  <p class="case__eyebrow">ATS Solar · Owner reporting &amp; CRM stages</p>
+                  <h3 class="flip-title">From ad spend to paid clients</h3>
+                  <p class="case__desc" data-type>
+                    I specified the CRM stages and owner reporting from Meta ad spend to paid sales, with definitions
+                    that keep every stage honest.
+                  </p>
+                  <dl class="case__meta">
+                    <div><dt>My role</dt><dd>CRM workflow &amp; reporting requirements</dd></div>
+                    <div><dt>Platform</dt><dd>GoHighLevel, Meta Ads</dd></div>
+                  </dl>
+                  <ul class="chips" aria-label="Artifacts">
+                    <li>Stage definitions</li>
+                    <li>KPI logic</li>
+                    <li>Missing-data rule</li>
+                  </ul>
+                </div>
+                <div class="case__visual">
+                  <div class="funnel" role="img" aria-label="Illustrative funnel: ad spend, leads, loan agreements received, paid clients">
+                    <div class="funnel__row" style="--w:100%;--i:0"><span class="funnel__bar"></span><span class="funnel__label">Ad spend</span></div>
+                    <div class="funnel__row" style="--w:76%;--i:1"><span class="funnel__bar"></span><span class="funnel__label">Leads</span></div>
+                    <div class="funnel__row" style="--w:50%;--i:2"><span class="funnel__bar"></span><span class="funnel__label">Loan agreements received</span></div>
+                    <div class="funnel__row" style="--w:30%;--i:3"><span class="funnel__bar"></span><span class="funnel__label">Paid clients</span></div>
+                  </div>
+                  <div class="rules">
+                    <p class="rule"><span class="rule__tag">Definition</span> A signed agreement is not a sale. The first payment is.</p>
+                    <p class="rule"><span class="rule__tag">Missing data</span> No stage history is reported as missing, never as zero activity.</p>
+                  </div>
+                  <p class="visual-note">Illustrative · no real campaign or client data</p>
+                </div>
+              </div>
+              <div class="case__back flip__face flip__back" aria-hidden="true">
+                <span class="case__back-label">Case 02 / 03</span>
+                <span class="case__back-name">ATS Solar</span>
+                <span class="case__back-tag">Owner reporting &amp; CRM stages</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- V.law -->
+          <article class="case flip" data-flip>
+            <div class="flip__inner">
+              <div class="case__front flip__face flip__front spot">
+                <div class="case__copy">
+                  <p class="case__eyebrow">V.law · Settlement disbursement flow</p>
+                  <h3 class="flip-title">From funding to reconciliation</h3>
+                  <p class="case__desc" data-type>
+                    As a venture partner, I help shape settlement-disbursement strategy and contribute requirements for
+                    payments, reconciliation and law-firm reporting.
+                  </p>
+                  <dl class="case__meta">
+                    <div><dt>My role</dt><dd>Product strategy &amp; business requirements</dd></div>
+                    <div><dt>Format</dt><dd>Product overview</dd></div>
+                  </dl>
+                  <ul class="chips" aria-label="Artifacts">
+                    <li>Payment workflows</li>
+                    <li>Reconciliation</li>
+                    <li>Law-firm reporting</li>
+                  </ul>
+                </div>
+                <div class="case__visual">
+                  <div class="disburse" role="img" aria-label="Flow: funding, then payment, then reconciliation, with an exception-handling branch from payment that returns to the flow">
+                    <div class="disburse__main">
+                      <span class="node">Funding</span>
+                      <span class="link" style="--i:0"></span>
+                      <div class="hub">
+                        <span class="node node--hub">Payment</span>
+                        <div class="disburse__branch">
+                          <span class="branch-line"></span>
+                          <span class="branch-if">if flagged</span>
+                          <span class="node node--alert">Exception handling</span>
+                          <span class="branch-caption">Resolved, then returned to the flow</span>
+                        </div>
+                      </div>
+                      <span class="link" style="--i:1"></span>
+                      <span class="node">Reconciliation</span>
+                    </div>
+                  </div>
+                  <p class="visual-note">Product overview, not proprietary architecture</p>
+                </div>
+              </div>
+              <div class="case__back flip__face flip__back" aria-hidden="true">
+                <span class="case__back-label">Case 03 / 03</span>
+                <span class="case__back-name">V.law</span>
+                <span class="case__back-tag">Settlement disbursement flow</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label"><span>04</span> Experience</p>
+          <h2 id="exp-title">Ventures and products.</h2>
+          <p class="section-lede">
+            Founder and operating roles across collectibles tech, consumer operations, legal fintech and a
+            brand launch.
+          </p>
+        </div>
+
+        <ol class="timeline" data-timeline data-flip-group>
+          <li class="role flip" data-flip>
+            <div class="flip__inner">
+              <div class="role__front flip__face flip__front">
+                <div class="role__head">
+                  <h3 class="flip-title">The Exchange&nbsp;/ ECV SnapSell</h3>
+                  <p class="role__title">Founder</p>
+                </div>
+                <ul class="role__points">
+                  <li>Define the workflow for photo-based coin identification, grading estimates and valuation.</li>
+                  <li>Turn valuation policy into prompts, review triggers and quality thresholds for app and kiosk pilots.</li>
+                </ul>
+              </div>
+              <div class="role__back flip__face flip__back" aria-hidden="true">
+                <span class="role__back-label">Role 01 / 04</span>
+                <span class="role__back-name">SnapSell</span>
+                <span class="role__back-tag">Founder</span>
+              </div>
+            </div>
+          </li>
+          <li class="role flip" data-flip>
+            <div class="flip__inner">
+              <div class="role__front flip__face flip__front">
+                <div class="role__head">
+                  <h3 class="flip-title">All Tort Solutions</h3>
+                  <p class="role__title">Founder &amp; Operations Executive</p>
+                </div>
+                <ul class="role__points">
+                  <li>Lead legal marketing and consumer advocacy operations, from intake and verification to case routing.</li>
+                  <li>Specify CRM workflows and owner reporting from Meta ad spend through leads, agreements and paid sales.</li>
+                </ul>
+              </div>
+              <div class="role__back flip__face flip__back" aria-hidden="true">
+                <span class="role__back-label">Role 02 / 04</span>
+                <span class="role__back-name">All Tort</span>
+                <span class="role__back-tag">Founder &amp; Ops Executive</span>
+              </div>
+            </div>
+          </li>
+          <li class="role flip" data-flip>
+            <div class="flip__inner">
+              <div class="role__front flip__face flip__front">
+                <div class="role__head">
+                  <h3 class="flip-title">V.law</h3>
+                  <p class="role__title">Venture Partner</p>
+                </div>
+                <ul class="role__points">
+                  <li>Help shape settlement-disbursement strategy and requirements for payments, reconciliation and reporting.</li>
+                </ul>
+              </div>
+              <div class="role__back flip__face flip__back" aria-hidden="true">
+                <span class="role__back-label">Role 03 / 04</span>
+                <span class="role__back-name">V.law</span>
+                <span class="role__back-tag">Venture Partner</span>
+              </div>
+            </div>
+          </li>
+          <li class="role role--brief flip" data-flip>
+            <div class="flip__inner">
+              <div class="role__front flip__face flip__front">
+                <div class="role__head">
+                  <h3 class="flip-title">Luxür Tequila</h3>
+                  <p class="role__title">Operations &amp; Strategy</p>
+                </div>
+                <ul class="role__points">
+                  <li>Develop the financial model, Miami launch plan and investor materials for an early-stage spirits brand.</li>
+                </ul>
+              </div>
+              <div class="role__back flip__face flip__back" aria-hidden="true">
+                <span class="role__back-label">Role 04 / 04</span>
+                <span class="role__back-name">Luxür</span>
+                <span class="role__back-tag">Operations &amp; Strategy</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label"><span>05</span> Skills</p>
+          <h2 id="skills-title" class="sheen">Technical and operating skills.</h2>
+        </div>
+
+        <div class="skills-grid" data-flip-group>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">01</span>
+                <h3 class="skill__title flip-title">Workflow architecture</h3>
+                <p class="skill__desc" data-type>Map decisions; set where AI assists and people approve.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">01</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">02</span>
+                <h3 class="skill__title flip-title">Prompt design</h3>
+                <p class="skill__desc" data-type>Versioned prompts, structured sources, clear fallbacks.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">02</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">03</span>
+                <h3 class="skill__title flip-title">Model evaluation</h3>
+                <p class="skill__desc" data-type>Blind reviews, edge cases and scorecards that set the bar.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">03</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">04</span>
+                <h3 class="skill__title flip-title">Program delivery</h3>
+                <p class="skill__desc" data-type>Requirements, milestones and handoffs engineers can build from.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">04</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">05</span>
+                <h3 class="skill__title flip-title">Systems &amp; integration</h3>
+                <p class="skill__desc" data-type>CRM handoffs, data mappings, API needs and error paths.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">05</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">06</span>
+                <h3 class="skill__title flip-title">Operations &amp; KPIs</h3>
+                <p class="skill__desc" data-type>Intake stages, KPI logic and clear owner reporting.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">06</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">07</span>
+                <h3 class="skill__title flip-title">Strategy &amp; rollout</h3>
+                <p class="skill__desc" data-type>Pilot scope, quality gates and phased rollouts tied to outcomes.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">07</span>
+              </div>
+            </div>
+          </article>
+          <article class="skill flip" data-flip>
+            <div class="skill__inner flip__inner">
+              <div class="skill__front flip__face flip__front spot">
+                <span class="skill__num">08</span>
+                <h3 class="skill__title flip-title">Governance &amp; review</h3>
+                <p class="skill__desc" data-type>Human approvals, access limits and auditable decisions.</p>
+              </div>
+              <div class="skill__back flip__face flip__back" aria-hidden="true">
+                <span class="skill__back-label">Skill</span>
+                <span class="skill__back-num">08</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="toolbox reveal">
+          <div class="toolbox__group">
+            <h3>Hands-on</h3>
+            <ul class="chips">
+              <li>ChatGPT</li>
+              <li>Prompt &amp; knowledge bases</li>
+              <li>Excel &amp; Google Sheets</li>
+              <li>GoHighLevel requirements</li>
+              <li>Meta Ads measurement</li>
+            </ul>
+          </div>
+          <div class="toolbox__group">
+            <h3>Delivery artifacts</h3>
+            <ul class="chips">
+              <li>Workflow maps</li>
+              <li>Product specifications</li>
+              <li>Pilot scorecards</li>
+              <li>Acceptance criteria</li>
+              <li>Developer handoffs</li>
+            </ul>
+          </div>
+          <div class="toolbox__group">
+            <h3>Leadership &amp; execution</h3>
+            <ul class="chips">
+              <li>Hiring &amp; onboarding</li>
+              <li>Stakeholder management</li>
+              <li>Vendor oversight</li>
+              <li>Budget &amp; pilot planning</li>
+              <li>Executive reporting</li>
+              <li>Operating reviews</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-inner reveal">
+        <p class="label"><span>06</span> Contact</p>
+        <h2 id="contact-title">Let’s build a workflow your team can trust.</h2>
+        <p class="section-lede">
+          I turn operational problems into AI workflows engineers can build and operators can verify. Email
+          works best.
+        </p>
+
+        <div class="contact-actions">
+          <a class="btn btn--primary btn--lg magnetic" href="mailto:daniel@alltortsolutions.com">
+            daniel@alltortsolutions.com
+          </a>
+          <button class="btn btn--ghost btn--lg" type="button" data-copy="daniel@alltortsolutions.com">
+            <span data-copy-label>Copy email</span>
+          </button>
+        </div>
+
+        <ul class="contact-links">
+          <li><a href="assets/Daniel-Clarin-Resume.pdf" download>Résumé (PDF)</a></li>
+          <!-- TODO: add Daniel's LinkedIn URL, then delete the hidden attribute -->
+          <li hidden><a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener" target="_blank">LinkedIn</a></li>
+          <!-- TODO: add Daniel's GitHub username, then delete the hidden attribute -->
+          <li hidden><a href="https://github.com/YOUR-USERNAME" rel="noopener" target="_blank">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Daniel Clarin · Coral Gables, Florida</p>
+      <a href="#top" class="to-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
